@@ -56,7 +56,7 @@ criterion = nn.CrossEntropyLoss()
 optimizer = torch.optim.Adam(model.parameters(), lr=0.01)
 
 # train and evaluate the model each epoch
-epochs = 25
+epochs = 17
 
 for epoch in range(1, epochs + 1):
     model.train()
