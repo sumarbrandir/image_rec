@@ -48,8 +48,7 @@ class Net(nn.Module):
         x = self.fc(x)
         return x
 
-# choose cpu or gpu
-device = 'cuda' if torch.cuda.is_available() else 'cpu'
+device = 'cpu'
 model = Net().to(device)
 
 criterion = nn.CrossEntropyLoss()
